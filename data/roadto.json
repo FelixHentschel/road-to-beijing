@@ -1,8 +1,8 @@
 {
- "fetched": "2026-11-21",
- "fingerprint": "7b0a3a4e8b08b0c2",
+ "fetched": "2026-11-25",
+ "fingerprint": "8327d9b532b7580a",
  "germanInField": 15,
- "wrAsOf": "17 Nov 2026",
+ "wrAsOf": "24 Nov 2026",
  "maxPerNation": 3,
  "near": 10,
  "events": [
@@ -147,7 +147,7 @@
      "score": 1146
     },
     {
-     "place": 182,
+     "place": 183,
      "name": "Louis BUSCHBECK",
      "score": 1138
     },
@@ -424,17 +424,17 @@
      "score": 1145
     },
     {
-     "place": 122,
+     "place": 121,
      "name": "Elena BURKARD",
      "score": 1130
     },
     {
-     "place": 185,
+     "place": 183,
      "name": "Lotte MEYBERG",
      "score": 1098
     },
     {
-     "place": 284,
+     "place": 279,
      "name": "Carolina SCHÄFER",
      "score": 1069
     }
@@ -518,12 +518,12 @@
      "score": 1160
     },
     {
-     "place": 206,
+     "place": 205,
      "name": "Theodor SCHUCHT",
      "score": 1094
     },
     {
-     "place": 402,
+     "place": 401,
      "name": "Maximilian THORWIRTH",
      "score": 1047
     }
@@ -732,7 +732,7 @@
    ],
    "notYet": [
     {
-     "place": 46,
+     "place": 47,
      "name": "Konstanze KLOSTERHALFEN",
      "score": 1184
     },
@@ -747,12 +747,12 @@
      "score": 1125
     },
     {
-     "place": 247,
+     "place": 244,
      "name": "Kira WEIS",
      "score": 1093
     },
     {
-     "place": 329,
+     "place": 324,
      "name": "Nele HEYMANN",
      "score": 1069
     }
@@ -868,12 +868,7 @@
      "score": 1232
     },
     {
-     "place": 137,
-     "name": "Nils VOIGT",
-     "score": 1129
-    },
-    {
-     "place": 235,
+     "place": 250,
      "name": "Johannes MOTSCHMANN",
      "score": 1097
     }
@@ -1652,12 +1647,12 @@
    ],
    "notYet": [
     {
-     "place": 434,
+     "place": 435,
      "name": "Johannes MOTSCHMANN",
      "score": 1126
     },
     {
-     "place": 440,
+     "place": 442,
      "name": "Nils VOIGT",
      "score": 1124
     }

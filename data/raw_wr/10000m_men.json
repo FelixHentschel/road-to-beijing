@@ -1,5 +1,5 @@
 {
- "asOf": "17 Nov 2026",
+ "asOf": "24 Nov 2026",
  "athletes": [
   {
    "place": 7,
@@ -7,27 +7,22 @@
    "score": 1232
   },
   {
-   "place": 137,
-   "name": "Nils VOIGT",
-   "score": 1129
-  },
-  {
-   "place": 194,
+   "place": 199,
    "name": "Davor Aaron BIENENFELD",
    "score": 1110
   },
   {
-   "place": 235,
+   "place": 250,
    "name": "Johannes MOTSCHMANN",
    "score": 1097
   },
   {
-   "place": 469,
+   "place": 473,
    "name": "Jona BODIRSKY",
    "score": 1055
   },
   {
-   "place": 474,
+   "place": 477,
    "name": "Nick JÄGER",
    "score": 1055
   }

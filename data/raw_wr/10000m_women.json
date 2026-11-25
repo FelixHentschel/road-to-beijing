@@ -1,13 +1,13 @@
 {
- "asOf": "17 Nov 2026",
+ "asOf": "24 Nov 2026",
  "athletes": [
   {
-   "place": 43,
+   "place": 42,
    "name": "Lisa MERKEL",
    "score": 1187
   },
   {
-   "place": 46,
+   "place": 47,
    "name": "Konstanze KLOSTERHALFEN",
    "score": 1184
   },
@@ -17,12 +17,12 @@
    "score": 1166
   },
   {
-   "place": 74,
+   "place": 103,
    "name": "Eva DIETERICH",
-   "score": 1163
+   "score": 1143
   },
   {
-   "place": 132,
+   "place": 133,
    "name": "Fabienne KÖNIGSTEIN",
    "score": 1128
   },
@@ -32,52 +32,52 @@
    "score": 1125
   },
   {
-   "place": 210,
+   "place": 206,
    "name": "Mia JURENKA",
    "score": 1104
   },
   {
-   "place": 213,
+   "place": 209,
    "name": "Pia SCHLATTMANN",
    "score": 1104
   },
   {
-   "place": 216,
+   "place": 212,
    "name": "Carolina SCHÄFER",
    "score": 1103
   },
   {
-   "place": 247,
+   "place": 244,
    "name": "Kira WEIS",
    "score": 1093
   },
   {
-   "place": 257,
+   "place": 254,
    "name": "Kiara NAHEN",
    "score": 1092
   },
   {
-   "place": 274,
+   "place": 273,
    "name": "Hannah STEGENWALLNER",
    "score": 1087
   },
   {
-   "place": 314,
+   "place": 309,
    "name": "Lotte MEYBERG",
    "score": 1073
   },
   {
-   "place": 329,
+   "place": 324,
    "name": "Nele HEYMANN",
    "score": 1069
   },
   {
-   "place": 409,
+   "place": 400,
    "name": "Jette BEERMANN",
    "score": 1048
   },
   {
-   "place": 482,
+   "place": 469,
    "name": "Julia KÜMPERS",
    "score": 1033
   }

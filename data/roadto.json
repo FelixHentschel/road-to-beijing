@@ -1,6 +1,6 @@
 {
- "fetched": "2026-11-28",
- "fingerprint": "3e6459eed9aab9f0",
+ "fetched": "2026-11-30",
+ "fingerprint": "847c27593e92e69c",
  "germanInField": 15,
  "wrAsOf": "24 Nov 2026",
  "maxPerNation": 3,
@@ -872,11 +872,6 @@
      "blocked": 0
     },
     {
-     "nat": "BDI",
-     "in": 2,
-     "blocked": 0
-    },
-    {
      "nat": "GBR",
      "in": 2,
      "blocked": 0
@@ -888,6 +883,11 @@
     },
     {
      "nat": "AUS",
+     "in": 1,
+     "blocked": 0
+    },
+    {
+     "nat": "BDI",
      "in": 1,
      "blocked": 0
     },

@@ -1,8 +1,8 @@
 {
- "fetched": "2026-11-30",
- "fingerprint": "847c27593e92e69c",
+ "fetched": "2026-12-03",
+ "fingerprint": "88047a6420ea2a33",
  "germanInField": 15,
- "wrAsOf": "24 Nov 2026",
+ "wrAsOf": "01 Dec 2026",
  "maxPerNation": 3,
  "near": 10,
  "events": [
@@ -402,15 +402,15 @@
    "fieldSize": 42,
    "standard": "14:36,00",
    "window": "23 AUG 2026 – 22 AUG 2027",
-   "assigned": 29,
+   "assigned": 31,
    "paths": {
     "wildcard": 2,
     "norm": 5,
-    "ranking": 22
+    "ranking": 24
    },
    "cutScore": 823,
-   "listLength": 42,
-   "blocked": 10,
+   "listLength": 49,
+   "blocked": 15,
    "athletes": [],
    "notYet": [
     {
@@ -429,12 +429,12 @@
      "score": 1130
     },
     {
-     "place": 183,
+     "place": 182,
      "name": "Lotte MEYBERG",
      "score": 1098
     },
     {
-     "place": 279,
+     "place": 275,
      "name": "Carolina SCHÄFER",
      "score": 1069
     }
@@ -443,12 +443,17 @@
     {
      "nat": "JPN",
      "in": 3,
-     "blocked": 6
+     "blocked": 11
     },
     {
      "nat": "ETH",
      "in": 4,
      "blocked": 3
+    },
+    {
+     "nat": "KEN",
+     "in": 4,
+     "blocked": 0
     },
     {
      "nat": "AUS",
@@ -457,11 +462,6 @@
     },
     {
      "nat": "ITA",
-     "in": 3,
-     "blocked": 0
-    },
-    {
-     "nat": "KEN",
      "in": 3,
      "blocked": 0
     },
@@ -476,7 +476,7 @@
      "blocked": 0
     },
     {
-     "nat": "CRO",
+     "nat": "CHN",
      "in": 1,
      "blocked": 0
     }
@@ -491,15 +491,15 @@
    "fieldSize": 42,
    "standard": "12:50,00",
    "window": "23 AUG 2026 – 22 AUG 2027",
-   "assigned": 29,
+   "assigned": 30,
    "paths": {
     "wildcard": 2,
     "norm": 6,
-    "ranking": 21
+    "ranking": 22
    },
    "cutScore": 785,
-   "listLength": 38,
-   "blocked": 6,
+   "listLength": 41,
+   "blocked": 8,
    "athletes": [],
    "notYet": [
     {
@@ -518,12 +518,12 @@
      "score": 1160
     },
     {
-     "place": 205,
+     "place": 204,
      "name": "Theodor SCHUCHT",
      "score": 1094
     },
     {
-     "place": 401,
+     "place": 402,
      "name": "Maximilian THORWIRTH",
      "score": 1047
     }
@@ -532,12 +532,12 @@
     {
      "nat": "JPN",
      "in": 3,
-     "blocked": 3
+     "blocked": 4
     },
     {
      "nat": "KEN",
      "in": 3,
-     "blocked": 2
+     "blocked": 3
     },
     {
      "nat": "USA",
@@ -550,6 +550,11 @@
      "blocked": 1
     },
     {
+     "nat": "AUS",
+     "in": 2,
+     "blocked": 0
+    },
+    {
      "nat": "FRA",
      "in": 2,
      "blocked": 0
@@ -557,11 +562,6 @@
     {
      "nat": "IRL",
      "in": 2,
-     "blocked": 0
-    },
-    {
-     "nat": "AUS",
-     "in": 1,
      "blocked": 0
     },
     {
@@ -742,17 +742,17 @@
      "score": 1166
     },
     {
-     "place": 141,
+     "place": 140,
      "name": "Alina REH",
      "score": 1125
     },
     {
-     "place": 244,
+     "place": 242,
      "name": "Kira WEIS",
      "score": 1093
     },
     {
-     "place": 324,
+     "place": 322,
      "name": "Nele HEYMANN",
      "score": 1069
     }
@@ -840,17 +840,17 @@
      "score": 1232
     },
     {
-     "place": 250,
+     "place": 242,
      "name": "Johannes MOTSCHMANN",
      "score": 1097
     },
     {
-     "place": 473,
+     "place": 459,
      "name": "Jona BODIRSKY",
      "score": 1055
     },
     {
-     "place": 477,
+     "place": 463,
      "name": "Nick JÄGER",
      "score": 1055
     }
@@ -1180,8 +1180,8 @@
     "ranking": 75
    },
    "cutScore": 1069,
-   "listLength": 703,
-   "blocked": 370,
+   "listLength": 705,
+   "blocked": 372,
    "athletes": [
     {
      "name": "Blanka DÖRFEL",
@@ -1262,7 +1262,7 @@
      "countryPos": 6,
      "score": 1114,
      "result": null,
-     "wrPlace": 343,
+     "wrPlace": 345,
      "label": null,
      "gap": 45,
      "where": null
@@ -1276,7 +1276,7 @@
      "countryPos": 7,
      "score": 1097,
      "result": null,
-     "wrPlace": 402,
+     "wrPlace": 405,
      "label": null,
      "gap": 28,
      "where": null
@@ -1290,7 +1290,7 @@
      "countryPos": 8,
      "score": 1095,
      "result": null,
-     "wrPlace": 414,
+     "wrPlace": 417,
      "label": null,
      "gap": 26,
      "where": null
@@ -1304,7 +1304,7 @@
      "countryPos": 9,
      "score": 1092,
      "result": null,
-     "wrPlace": 418,
+     "wrPlace": 422,
      "label": null,
      "gap": 23,
      "where": null
@@ -1318,7 +1318,7 @@
      "countryPos": 10,
      "score": 1084,
      "result": null,
-     "wrPlace": 457,
+     "wrPlace": 462,
      "label": null,
      "gap": 15,
      "where": null
@@ -1332,7 +1332,7 @@
      "countryPos": 11,
      "score": 1074,
      "result": null,
-     "wrPlace": 493,
+     "wrPlace": 497,
      "label": null,
      "gap": 5,
      "where": null
@@ -1346,7 +1346,7 @@
      "countryPos": 12,
      "score": 1073,
      "result": null,
-     "wrPlace": 497,
+     "wrPlace": 501,
      "label": null,
      "gap": 4,
      "where": null
@@ -1360,7 +1360,7 @@
      "countryPos": 13,
      "score": 1061,
      "result": null,
-     "wrPlace": 540,
+     "wrPlace": 542,
      "label": null,
      "gap": -8,
      "where": null
@@ -1374,7 +1374,7 @@
      "countryPos": 14,
      "score": 1057,
      "result": null,
-     "wrPlace": 557,
+     "wrPlace": 559,
      "label": null,
      "gap": -12,
      "where": null
@@ -1388,7 +1388,7 @@
      "countryPos": 15,
      "score": 1047,
      "result": null,
-     "wrPlace": 612,
+     "wrPlace": 614,
      "label": null,
      "gap": -22,
      "where": null
@@ -1402,7 +1402,7 @@
      "countryPos": 16,
      "score": 1045,
      "result": null,
-     "wrPlace": 619,
+     "wrPlace": 621,
      "label": null,
      "gap": -24,
      "where": null
@@ -1416,7 +1416,7 @@
      "countryPos": 17,
      "score": 1036,
      "result": null,
-     "wrPlace": 669,
+     "wrPlace": 671,
      "label": null,
      "gap": -33,
      "where": null
@@ -1427,12 +1427,12 @@
     {
      "nat": "ETH",
      "in": 3,
-     "blocked": 143
+     "blocked": 144
     },
     {
      "nat": "KEN",
      "in": 4,
-     "blocked": 90
+     "blocked": 91
     },
     {
      "nat": "USA",
@@ -1482,9 +1482,9 @@
     "label": 5,
     "ranking": 67
    },
-   "cutScore": 1095,
-   "listLength": 715,
-   "blocked": 382,
+   "cutScore": 1098,
+   "listLength": 700,
+   "blocked": 368,
    "athletes": [
     {
      "name": "Amanal PETROS",
@@ -1511,7 +1511,7 @@
      "result": null,
      "wrPlace": 65,
      "label": null,
-     "gap": 126,
+     "gap": 123,
      "where": null
     },
     {
@@ -1525,7 +1525,7 @@
      "result": null,
      "wrPlace": 78,
      "label": null,
-     "gap": 119,
+     "gap": 116,
      "where": null
     },
     {
@@ -1539,7 +1539,7 @@
      "result": null,
      "wrPlace": 110,
      "label": null,
-     "gap": 96,
+     "gap": 93,
      "where": null
     },
     {
@@ -1553,7 +1553,7 @@
      "result": null,
      "wrPlace": 197,
      "label": null,
-     "gap": 66,
+     "gap": 63,
      "where": null
     },
     {
@@ -1567,7 +1567,7 @@
      "result": null,
      "wrPlace": 252,
      "label": null,
-     "gap": 52,
+     "gap": 49,
      "where": null
     },
     {
@@ -1579,9 +1579,9 @@
      "countryPos": 7,
      "score": 1114,
      "result": null,
-     "wrPlace": 412,
+     "wrPlace": 413,
      "label": null,
-     "gap": 19,
+     "gap": 16,
      "where": null
     },
     {
@@ -1593,9 +1593,9 @@
      "countryPos": 8,
      "score": 1102,
      "result": null,
-     "wrPlace": 476,
+     "wrPlace": 478,
      "label": null,
-     "gap": 7,
+     "gap": 4,
      "where": null
     },
     {
@@ -1607,9 +1607,9 @@
      "countryPos": 9,
      "score": 1085,
      "result": null,
-     "wrPlace": 569,
+     "wrPlace": 572,
      "label": null,
-     "gap": -10,
+     "gap": -13,
      "where": null
     },
     {
@@ -1621,20 +1621,20 @@
      "countryPos": 10,
      "score": 1070,
      "result": null,
-     "wrPlace": 651,
+     "wrPlace": 655,
      "label": null,
-     "gap": -25,
+     "gap": -28,
      "where": null
     }
    ],
    "notYet": [
     {
-     "place": 435,
+     "place": 434,
      "name": "Johannes MOTSCHMANN",
      "score": 1126
     },
     {
-     "place": 442,
+     "place": 441,
      "name": "Nils VOIGT",
      "score": 1124
     }
@@ -1643,17 +1643,17 @@
     {
      "nat": "KEN",
      "in": 3,
-     "blocked": 135
+     "blocked": 127
     },
     {
      "nat": "ETH",
      "in": 3,
-     "blocked": 105
+     "blocked": 103
     },
     {
      "nat": "JPN",
      "in": 3,
-     "blocked": 73
+     "blocked": 72
     },
     {
      "nat": "USA",
@@ -1663,12 +1663,7 @@
     {
      "nat": "CHN",
      "in": 3,
-     "blocked": 18
-    },
-    {
-     "nat": "ERI",
-     "in": 3,
-     "blocked": 7
+     "blocked": 17
     },
     {
      "nat": "MAR",
@@ -1679,6 +1674,11 @@
      "nat": "UGA",
      "in": 3,
      "blocked": 6
+    },
+    {
+     "nat": "ERI",
+     "in": 3,
+     "blocked": 5
     }
    ]
   }

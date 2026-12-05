@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-03",
- "fingerprint": "88047a6420ea2a33",
+ "fetched": "2026-12-05",
+ "fingerprint": "c41afc142170459b",
  "germanInField": 15,
  "wrAsOf": "01 Dec 2026",
  "maxPerNation": 3,
@@ -583,7 +583,8 @@
    "assigned": 27,
    "paths": {
     "wildcard": 1,
-    "ranking": 26
+    "norm": 1,
+    "ranking": 25
    },
    "cutScore": 1169,
    "listLength": 234,
@@ -593,7 +594,7 @@
      "name": "Lisa MERKEL",
      "status": "in",
      "path": "ranking",
-     "pos": 24,
+     "pos": 25,
      "wait": null,
      "countryPos": 1,
      "score": 1171,
@@ -779,11 +780,6 @@
      "blocked": 0
     },
     {
-     "nat": "NED",
-     "in": 2,
-     "blocked": 0
-    },
-    {
      "nat": "RSA",
      "in": 2,
      "blocked": 0
@@ -795,6 +791,11 @@
     },
     {
      "nat": "AUS",
+     "in": 1,
+     "blocked": 0
+    },
+    {
+     "nat": "BDI",
      "in": 1,
      "blocked": 0
     }
